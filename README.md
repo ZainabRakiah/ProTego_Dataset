@@ -1,1 +1,1 @@
-Geocoded spatial safety and Bangalore hospital datasets (5,000+ records) powering the ProTego safety-aware navigation system.
+Geocoded spatial safety (5,000+ records) and Bangalore hospital records powering the ProTego
